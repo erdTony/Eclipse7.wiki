@@ -6,6 +6,8 @@ Welcome to the Eclipse7 Repository wiki!
 
 ### IREngine
 
+### [GrimView](./desktop/grimview.md)
+
 ## Libs
 
 ### eirBase
