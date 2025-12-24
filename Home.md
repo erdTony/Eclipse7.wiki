@@ -2,6 +2,10 @@ Welcome to the Eclipse7 Repository wiki!
 
 # Project Contents
 
+## Virtual Machines
+
+### [Magny - Kubuntu Base](Magni)
+
 ## Desktop
 
 ### IREngine
