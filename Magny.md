@@ -11,7 +11,7 @@
 * $ `sudo apt upgrade`
 * $ `sudo apt install snapd`
 
-### GitKraken
+### SNAPable
 * $ `sudo snap install gitkraken --classic`
 
 ### Chromium browser
@@ -23,3 +23,14 @@
 
 ### Finish
 * $ `sudo apt upgrade`
+
+## Other Base Software
+
+### From Discover GUI
+* Okular
+* Okular-Images
+* Okular-PDF
+* Notepad Next
+
+
+
