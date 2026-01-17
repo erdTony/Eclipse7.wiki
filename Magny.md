@@ -6,19 +6,20 @@
 
 ## Setup
 
+### Basics
 * $ `sudo apt update`
 * $ `sudo apt upgrade`
 * $ `sudo apt install snapd`
 
+### GitKraken
 * $ `sudo snap install gitkraken --classic`
 
-
+### Chromium browser
 * $ `mkdir ~/tmp`
 * $ `cd ~/tmp`
 * $ `wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb`
 * $ `sudo apt install ./google-chrome-stable_current_amd64.deb`
-* $ ~~~`sudo apt install google-chrome-stable`~~~
+* $ ~`sudo apt install google-chrome-stable`~
 
-
-
+### Finish
 * $ `sudo apt upgrade`
