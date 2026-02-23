@@ -23,17 +23,21 @@ Welcome to the Eclipse7 Repository wiki!
 
 ## Desktop
 
-### IREngine
+### [IREngine](./desktop/irengine.md): Eclipse Identity Recognition Engine
+### [FrimView](./desktop/frimview.md): Frame Image Viewer
+### [FaceView](./desktop/frimview.md): Detected Face Viewer
+### [VidView](./desktop/frimview.md): Video Viewer
 
-### [GrimView](./desktop/grimview.md)
 
-## Libs
-
-### eirBase
+## Eclipse Libs
 
 ### eirCore
 
 ### eirGui
+
+### eirImage - Color Management and Still Images
+
+### eirVideo - The Magic of Moving Pictures
 
 ### eirWidgets
 
