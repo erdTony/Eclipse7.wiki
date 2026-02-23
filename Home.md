@@ -45,6 +45,48 @@ Welcome to the Eclipse7 Repository wiki!
 
 ### eirStore
 
+## QtCV Libs - OpenCV4 interface with Qt6 classes
+
+### QtCVutil - Utilities for interfacing
+
+### QtCVcore - Interface to QpenCV4 core module: Core functionality
+
+### QtCVimgproc - Interface to QpenCV4 imgproc module: Image Processing
+
+### QtCVimgcodecs - Interface to QpenCV4 imgcodecs module: Image file reading and writing
+
+### QtCVvideoio - Interface to QpenCV4 videoio module: Video I/O
+
+### QtCVhighgui - Interface to QpenCV4 highgui module: High-level GUI
+
+### QtCVvideoio - Interface to QpenCV4 video module: Video Analysis
+
+### QtCVcalib3d - Interface to QpenCV4 calib3d module: Camera Calibration and 3D Reconstruction
+
+### QtCVfeatures2d - Interface to QpenCV4 fatures2d module: 2D Features Framework
+
+### QtCVobjdetect - Interface to QpenCV4 objdetect module: Object Detection
+
+### QtCVdnn - Interface to QpenCV4 objdetect module: Deep Neural Network
+
+### QtCVml - Interface to QpenCV4 ml module: Machine Learning
+
+### QtCVflann - Interface to QpenCV4 flann module: Clustering and Search in Multi-Dimensional Spaces
+
+### QtCVphoto - Interface to QpenCV4 photo module: Computational Photography
+
+### QtCVstitching - Interface to QpenCV4 stitching module: Images Stitching
+
+### QtCVgapi - Interface to QpenCV4 gapi module: Graph API
+
+## QtCVX Libs - OpenCV4 extras interface with Qt6 classes
+
+### QtCValphamat - Interface to QpenCV4 alphamat extra module: Alpha Matting
+
+
+
+
+
 
 
 
