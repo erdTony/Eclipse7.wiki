@@ -47,7 +47,7 @@ Welcome to the Eclipse7 Repository wiki!
 
 ## QtCV Libs - OpenCV4 interface with Qt6 classes
 
-### QtCVutil - Utilities for interfacing
+### QtCVutils - Utilities for interfacing
 
 ### QtCVcore - Interface to QpenCV4 core module: Core functionality
 
