@@ -2,10 +2,11 @@ Welcome to the Eclipse7 Repository wiki!
 
 # Project Contents
 
-## Development Environment (Linux/Kuuntu)
+## Development Environment (Linux/Ubuntu)
 
-* Kubuntu 25.10
-  * User: coder:code `/home/code`
+* Ubuntu 25.10
+  * User: Alan Tooring `toor:9286` `/home/toor`
+  * User: Joe Coder `coder:code` `/home/code`
 * Chromium
 * GitKraken
   * Clone into `/home/code/repo`s 
