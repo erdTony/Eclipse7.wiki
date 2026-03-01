@@ -30,7 +30,36 @@ Welcome to the Eclipse7 Repository wiki!
 * Python 3: `sudo apt install python3`
 * Python Toys: `sudo apt install python3-pip python3-venv`
 * Qt download: `https://www.qt.io/development/download-qt-installer-oss`
+* Make executable: `~/Downloads$ chmod 777 ./qt-online-installer-linux-x64-4.10.0.run` 
 * Qt install: ~/Downloads$ `sudo ./qt-online-installer-linux-x64-4.10.0.run` 
+  * _Note: Only for first time install, later use Maintenance Tool to modify._
+  * Welcome: [Next]
+  * Login: eclipseir.tony@gmail.com:03Aug#10, Disable [Next]
+  * Obligations: Check I have read, `EclipseIR` [Next]
+  * Options: Check Desktop, &iquest;Mobile>?, and Custom [Next]
+  * Customize: 
+    * Extensions
+      * Qt PDF, Qt 6.10.2, both
+    * Qt 
+      * Qt 6.10.2
+        * Desktop, Android
+          * Additional Libraries
+            * Uncheck Charts, Quick 3D, Sgader
+            * Check Http Server, Image Formats, Multimedia, State Machines
+          * Check Debug Info
+      * Build Tools
+        * Check Installer
+    * [Next]
+  * Agreement: Agree [Next]
+  * Summary: Verify [Install]
+  * Installing: Make a drink
+  * Finished: [Finish]
+
+
+
+
+
+
 * OpenCV Libraries: `sudo apt install libopencv-dev`
 * [Qt Preferences](QtPrefs.md)
 * [OpenCV4.pri](OpenCV4pri.nd)
