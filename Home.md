@@ -2,7 +2,9 @@ Welcome to the Eclipse7 Repository wiki!
 
 # Project Contents
 
-## Development Environment (Linux/Ubuntu)
+## Manzy
+
+### System Setup
 
 * Ubuntu 25.10
   * User: Alan Tooring `toor:9286` `/home/toor`
@@ -12,6 +14,9 @@ Welcome to the Eclipse7 Repository wiki!
   * Clone into `/home/code/repo`s 
   * Setup Builds into `/home/code/bin/`...
 * Update & Upgrade: `sudo apt update` & `sudo apt upgrade`
+
+### Development Environment
+
 * Linux Build Tools: `sudo apt install build-essential`
 * Python 3: `sudo apt install python3`
 * Python Toys: `sudo apt install python3-pip python3-venv`
