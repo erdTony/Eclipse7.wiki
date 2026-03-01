@@ -13,6 +13,19 @@ Welcome to the Eclipse7 Repository wiki!
 * Chromium: $ `snap install chromium`
   * Login: EIRtony (magentaish) eclipseir.tony:O3Aug#10
   * Login: TonyFRM (blueish) tony.otto.frm:Lanc3r#7679
+* LxQt Configuration Center
+  * Network Connections
+    * eno1
+      * Switch Method from DHCP to Manual
+      * Add static Address 192.168.2.101/24
+      * Add DNS servers: 192.168.2.1, 8.8.8.8, 8.4.4.8
+      * [Save]
+  * Bluetooth Manager: _TBD Add Headset_
+  * Openbox: 
+    * Appearance
+      * Button Order: NLMC
+  * XScreenSaver:
+    * Blank Only, Blank After 30, NO Lock
 * GitKraken: `sudo snap install gitkraken --classic`
   * Clone into `/home/code/repo`
     * Elipse7
