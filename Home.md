@@ -54,12 +54,7 @@ Welcome to the Eclipse7 Repository wiki!
   * Summary: Verify [Install]
   * Installing: Make a drink
   * Finished: [Finish]
-
-
-
-
-
-
+* OpenGL: `sudo apt install libgl1-mesa-dev libglu1-mesa-dev freeglut3-dev`
 * OpenCV Libraries: `sudo apt install libopencv-dev`
 * [Qt Preferences](QtPrefs.md)
 * [OpenCV4.pri](OpenCV4pri.nd)
