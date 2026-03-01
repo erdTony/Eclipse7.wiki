@@ -9,11 +9,20 @@ Welcome to the Eclipse7 Repository wiki!
 * Ubuntu 25.10
   * User: Alan Tooring `toor:9286` `/home/toor`
   * User: Joe Coder `coder:code` `/home/code`
-* Chromium
-* GitKraken
-  * Clone into `/home/code/repo`s 
-  * Setup Builds into `/home/code/bin/`...
 * Update & Upgrade: `sudo apt update` & `sudo apt upgrade`
+* Chromium: $ `snap install chromium`
+  * Login: EIRtony (magentaish) eclipseir.tony:O3Aug#10
+  * Login: TonyFRM (blueish) tony.otto.frm:Lanc3r#7679
+* GitKraken: `sudo snap install gitkraken --classic`
+  * Clone into `/home/code/repo`
+    * Elipse7
+    * QtCV
+    * CIRC
+    * Moringa
+    * MBFIA
+    * INDI2
+    * ottoZcode
+  * Setup Builds into `/home/code/bin/`...
 
 ### Development Environment
 
@@ -21,7 +30,7 @@ Welcome to the Eclipse7 Repository wiki!
 * Python 3: `sudo apt install python3`
 * Python Toys: `sudo apt install python3-pip python3-venv`
 * Qt download: `https://www.qt.io/development/download-qt-installer-oss`
-* Qt install: ~/Downloads $ `sudo ./qt-online-installer-linux-x64-4.10.0.run` 
+* Qt install: ~/Downloads$ `sudo ./qt-online-installer-linux-x64-4.10.0.run` 
 * OpenCV Libraries: `sudo apt install libopencv-dev`
 * [Qt Preferences](QtPrefs.md)
 * [OpenCV4.pri](OpenCV4pri.nd)
